@@ -1,0 +1,18 @@
+AfrUnlock v1.0 - AFR DirectX 11 sur 2x RTX 5090, pilote 572.83 uniquement
+
+INSTALLER
+1. Cree un point de restauration Windows. SLI active.
+2. Lance AfrUnlock-v1.0.exe, choix 1. Redemarre.
+3. Profile Inspector, profil de l'exe de Fire Strike :
+   nombre de GPU = TWO, mode de rendu = FORCE_AFR2, SLI bits d'origine.
+4. Fire Strike, custom run, Graphics Test 1 seul, plein ecran, V-Sync/G-Sync coupes.
+
+REVENIR EN ARRIERE
+Lance AfrUnlock-v1.0.exe, choix 2, puis redemarre.
+Ecran noir : demarre en mode sans echec, meme manipulation.
+Garde l'exe sur le PC de bench. Dernier recours : reinstaller le 572.83.
+
+CE QUI EST MODIFIE
+nvwgf2umx.dll : 16 octets a l'offset 0x1BC60D + somme de controle PE.
+L'original est garde a cote : nvwgf2umx.dll.orig
+La signature NVIDIA de cette DLL n'est plus valide apres le patch.
